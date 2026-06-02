@@ -1,0 +1,6 @@
+{
+  "name": "Precision Engineering Portfolio",
+  "description": "Showcase of high-performance automotive componentry, aerospace-grade assemblies, and advanced structural simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
